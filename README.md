@@ -4,7 +4,7 @@
 
 `make` でビルドできるサンプルは [kuin-code-samples](https://github.com/tatt61880/kuin-code-samples) にまとめています。
 
-| サンプル | ソース | 入力・操作 | 元リポジトリ作成日（日本時間） |
+| サンプル | ソース | 入力・操作 | 元リポジトリ作成日 |
 | --- | --- | --- | --- |
 | [3Dカメラ](camera/) | [sample.kn](camera/sample.kn) | 十字キーで視点の向きを変え、R・Lで前後に移動します。 | 2013-11-20 |
 | [ClickTyping](clicktyping/) | [click_typing.kn](clicktyping/click_typing.kn) | 画面のキーボードをクリックして文字を入力します。 | 2013-03-31 |
