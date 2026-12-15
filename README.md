@@ -14,5 +14,3 @@
 | ライフゲーム（画像入力） | [lifegame.kn](lifegame2/lifegame.kn) | 第1引数にBMPファイルを指定します。省略時は [input.bmp](lifegame2/input.bmp) を使います。 | 2016-03-22 |
 | [マインスイーパ](minesweeper/) | [Minesweeper.kn](minesweeper/Minesweeper.kn) | 左クリックでマスを開き、右クリックで旗を立てたり外したりします。 | 2013-12-06 |
 | リバーシ | [reversi.kn](reversi/reversi.kn) | 左クリックで石を置きます。 | 2013-03-24 |
-
-**クロッシング問題を実行すると、同梱の `answer.txt` が上書きされます。** 当時の解説を残す場合は、実行前に別名で保存してください。
