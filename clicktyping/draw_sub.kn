@@ -1,5 +1,5 @@
 {
-draw_dub.kn
+draw_sub.kn
 Last Modified: 2018/02/14 23:15:57.
 Created by @tatt61880
 https://twitter.com/tatt61880
@@ -53,7 +53,7 @@ end func
 	+func init() :@EndingAnimation
 		do me.count :: 0
 		do me.message :: "Thank you for playing!"
-		do me.kuin :: "Programming lauguage: Kuin (Kuina: @kuina_ch)"
+		do me.kuin :: "Programming language: Kuin (Kuina: @kuina_ch)"
 		do me.fontcreator :: "Font: AiNIFont (AiNI: @aini_bellwood)"
 		do me.other :: "The others: tatt61880 (Tatt: @tatt61880)"
 		do me.code :: "" {

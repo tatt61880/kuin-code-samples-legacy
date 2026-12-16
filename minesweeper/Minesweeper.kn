@@ -48,7 +48,7 @@ func Main()
 		do @ClickFlagL :: false
 		do @ClickFlagR :: false
 		do @OpenCount :: 0
-		do InitSqures()
+		do InitSquares()
 		do SetMines(@Mines)
 		while a()
 			do Kuin@Act()
@@ -65,7 +65,7 @@ func Main()
 	end while
 
 	{初期化}
-	func InitSqures()
+	func InitSquares()
 		do @Squares :: #[@Height + 2][]@Square
 		foreach s(@Squares)
 			do s :: #[@Width + 2]@Square
